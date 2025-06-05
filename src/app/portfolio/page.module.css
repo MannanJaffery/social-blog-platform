@@ -1,0 +1,19 @@
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+}
+.items{
+    display: flex;
+    gap: 50px;
+}
+.img{
+    border: 5px solid #bbb;
+}
+.htitle{
+    font-weight: bold;
+    
+    
+}
+
